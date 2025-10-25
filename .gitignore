@@ -1,0 +1,21 @@
+
+# for vim swap files 
+*~
+*.swp
+*.swo
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 
+build/
+release/
+*.apk
+*.zip
+ACERelease/
+ModderRelease/
+
+
